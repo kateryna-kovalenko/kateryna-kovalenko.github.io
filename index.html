@@ -238,12 +238,12 @@ a.cert:hover .yr{color:var(--acc)}
 .c-head p{margin:0 0 24px;max-width:42ch}
 .c-mail{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .c-copy{container-type:inline-size;display:flex;align-items:center;gap:8px;min-height:52px;width:100%;max-width:440px;padding:6px 6px 6px 16px;border-radius:12px;border:1px solid var(--cl);background:var(--ct)}
-.c-addr{flex:1;min-width:0;font-size:clamp(10.5px,calc((100cqi - 100px) / 18.2),16px);font-weight:500;white-space:nowrap;letter-spacing:-.01em;text-decoration:none;color:var(--cf)}.c-addr:hover{opacity:.8}
+.c-addr{flex:1;min-width:0;font-size:clamp(10.5px,calc((100cqi - 100px) / 21.3),16px);font-weight:500;white-space:nowrap;letter-spacing:-.01em;text-decoration:none;color:var(--cf)}.c-addr:hover{opacity:.8}
 .c-ic{flex:none;min-height:40px;padding:0 12px;border:0;border-radius:8px;font:inherit;font-size:14px;font-weight:500;color:var(--cb);background:var(--cf);cursor:pointer;transition:background .2s,color .2s}
 .c-ic:hover{opacity:.88}
 .c-ic{width:40px;padding:0;display:grid;place-items:center}.c-ic #copyLbl{display:none}
 .c-ic-svg{display:block;width:18px;height:18px}
-.c-addr{font-size:clamp(10.5px,calc((100cqi - 60px) / 18.2),16px)!important}
+.c-addr{font-size:clamp(10.5px,calc((100cqi - 60px) / 21.3),16px)!important}
 @media(max-width:760px){.beyond .bw-head .bw-nav{display:none}}
 @media(max-width:480px){.c-copy{padding-left:14px;gap:6px}.contact{padding:34px 24px 30px;gap:30px}.c-head h2{margin-bottom:14px}.c-head p{margin-bottom:28px}.c-links{gap:12px}.c-links a{padding:18px}}
 .c-ic.ok{background:#4cc88a;color:#0d2a1b}
@@ -526,7 +526,7 @@ a.cert:hover .yr{color:var(--acc)}
  <p class="bio">8+ years in design. I love making complex things simple. Based in Bulgaria, working remotely.</p>
  <div class="social">
   <a href="https://www.linkedin.com/in/kovkateryna">LinkedIn ↗</a>
-  <a href="mailto:ekateryna.klymenkova@gmail.com">Gmail ↗</a>
+  <a href="mailto:kateryna.kovalenko.design@gmail.com">Gmail ↗</a>
   <a href="https://t.me/kov_kateryna">Telegram ↗</a>
  </div>
  <p class="copy">© 2026 Kateryna Kovalenko</p>
@@ -624,7 +624,7 @@ a.cert:hover .yr{color:var(--acc)}
    <h2>Let's talk about your product.</h2>
    <p class="mute">Open to remote Product Designer and Senior UI/UX roles. Email or Telegram is the fastest way to reach me.</p>
    <div class="c-mail">
-    <div class="c-copy"><a class="c-addr" href="mailto:ekateryna.klymenkova@gmail.com">ekateryna.klymenkova@gmail.com</a><button class="c-ic" id="copyMail" type="button" aria-label="Copy email"><svg class="c-ic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span id="copyLbl">Copy</span></button></div>
+    <div class="c-copy"><a class="c-addr" href="mailto:kateryna.kovalenko.design@gmail.com">kateryna.kovalenko.design@gmail.com</a><button class="c-ic" id="copyMail" type="button" aria-label="Copy email"><svg class="c-ic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span id="copyLbl">Copy</span></button></div>
    </div>
   </div>
   <div class="c-links">
@@ -919,7 +919,7 @@ try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
 tb.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}paint()});
 paint();
 const cbar=$('casebar');const tbar=$('topbar');const stick=()=>{cbar.classList.toggle('stuck',scrollY>8);tbar.classList.toggle('stuck',scrollY>8)};addEventListener('scroll',stick,{passive:true});
-const cm=$('copyMail');cm.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ekateryna.klymenkova@gmail.com');cm.classList.add('ok');$('copyLbl').textContent='Copied';setTimeout(()=>{cm.classList.remove('ok');$('copyLbl').textContent='Copy'},1800)}catch(e){$('copyLbl').textContent='Select it';}});
+const cm=$('copyMail');cm.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('kateryna.kovalenko.design@gmail.com');cm.classList.add('ok');$('copyLbl').textContent='Copied';setTimeout(()=>{cm.classList.remove('ok');$('copyLbl').textContent='Copy'},1800)}catch(e){$('copyLbl').textContent='Select it';}});
 {const lb=$('lb'),inn=$('lbIn');let last=null,gal=null;
  const show=t=>{inn.innerHTML='';const c=t.cloneNode(true);c.removeAttribute('loading');inn.appendChild(c);lb.scrollTop=0};
  const close=()=>{lb.classList.remove('on','gal');inn.innerHTML='';document.body.style.overflow='';const g=gal;gal=null;if(g&&g.done)g.done();if(last)last.focus?.()};
