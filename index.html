@@ -526,7 +526,7 @@ a.cert:hover .yr{color:var(--acc)}
  <p class="bio">8+ years in design. I love making complex things simple. Based in Bulgaria, working remotely.</p>
  <div class="social">
   <a href="https://www.linkedin.com/in/kovkateryna">LinkedIn ↗</a>
-  <a href="mailto:kateryna.kovalenko.design@gmail.com">Gmail ↗</a>
+  <a href="mailto:kateryna.kovalenko.design@gmail.com" id="sideMail" title="Copy email">Gmail ↗</a>
   <a href="https://t.me/kov_kateryna">Telegram ↗</a>
  </div>
  <p class="copy">© 2026 Kateryna Kovalenko</p>
@@ -919,6 +919,7 @@ try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
 tb.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}paint()});
 paint();
 const cbar=$('casebar');const tbar=$('topbar');const stick=()=>{cbar.classList.toggle('stuck',scrollY>8);tbar.classList.toggle('stuck',scrollY>8)};addEventListener('scroll',stick,{passive:true});
+const sm=$('sideMail');if(sm){sm.addEventListener('click',async ev=>{ev.preventDefault();try{await navigator.clipboard.writeText('kateryna.kovalenko.design@gmail.com');sm.textContent='Email copied ✓';setTimeout(()=>{sm.textContent='Gmail ↗'},1800)}catch(e){location.href=sm.href}})}
 const cm=$('copyMail');cm.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('kateryna.kovalenko.design@gmail.com');cm.classList.add('ok');$('copyLbl').textContent='Copied';setTimeout(()=>{cm.classList.remove('ok');$('copyLbl').textContent='Copy'},1800)}catch(e){$('copyLbl').textContent='Select it';}});
 {const lb=$('lb'),inn=$('lbIn');let last=null,gal=null;
  const show=t=>{inn.innerHTML='';const c=t.cloneNode(true);c.removeAttribute('loading');inn.appendChild(c);lb.scrollTop=0};
